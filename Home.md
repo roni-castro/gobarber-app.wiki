@@ -6,7 +6,7 @@ Atualmente o fastlane requer o Ruby instalado na máquina com a versão 2.4 - 2.
 Para isso utilize algum gerenciador de versão como o `rvm` para conseguir instalar a versão 2.7, por exemplo. 
 ### Instalação do rvm + Ruby versão 2.7 (Etapa opcional, caso a máquina já tenha instalado Ruby 2.4 até 2.7)
 
-1 - Instala o rvm
+1 - Instala o [rvm](https://rvm.io/)
 ```console
 \curl -sSL https://get.rvm.io | bash -s stable 
 ```
