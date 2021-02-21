@@ -11,9 +11,9 @@ Para isso utilize algum gerenciador de versão como o `rvm` para conseguir insta
 \curl -sSL https://get.rvm.io | bash -s stable 
 ```
 
-2 - Instala a versão 2.7 do ruby usando rvm
+2 - Instala a versão 2.7.X do ruby usando rvm
 ```console
-rvm install 2.7 #download ruby 2.7.X
+rvm install 2.7
 ```
 
 3 - Assim que for instalado, verifique a versão instalada usando `rvm list` e atribua a versão do ruby 2.7 como a default. 
