@@ -140,10 +140,10 @@ platform :android do
 end
 ```
 
-2 - Para testar o deploy localmente, será necessário ter a chave `production.keystore` dentro da pasta `android/app`. Para gerar ela basta rodar o comando abaixo estando dentro da pasta android. Ele basicamente irá pegar o conteúdo base64 presente no environment `MYAPP_KEYSTORE_BASE64` do terminal e gerar uma chave com o nome que está na variável `MYAPP_UPLOAD_STORE_FILE`, dentro da pasta `android/app/`:
+2 - Para testar o deploy localmente, será necessário ter a chave `production.keystore` dentro da pasta `android/app`. Para gerar ela basta rodar o comando abaixo estando dentro da pasta android. Ele basicamente irá pegar o conteúdo base64 presente no environment `MYAPP_KEYSTORE_BASE64` do terminal e gerar uma chave com o nome que está na variável `MYAPP_UPLOAD_STORE_FILE`, dentro da pasta `android/app/` e `android/`:
 
 ```console
- echo $MYAPP_KEYSTORE_BASE64 | base64 -d > app/${MYAPP_UPLOAD_STORE_FILE}
+echo $MYAPP_KEYSTORE_BASE64 | base64 -d > app/${MYAPP_UPLOAD_STORE_FILE} > ${MYAPP_UPLOAD_STORE_FILE}
 ```
 
 3 - Execute o comando abaixo para iniciar o processo de build e de deploy na loja da Google PlayStore Beta
