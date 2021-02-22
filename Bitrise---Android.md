@@ -23,4 +23,6 @@ echo $MYAPP_KEYSTORE_BASE64 | base64 -d > app/${MYAPP_UPLOAD_STORE_FILE} > ${MYA
    * MYAPP_KEYSTORE_BASE64
    * MYAPP_PLAYSTORE_KEY_JSON_DATA
 
-5. Execute o build.
+Marque no Secrets do Bitrise a opção `make it protected`  para todas elas, para evitar de alguém copiá-las
+
+6. Execute o build.
