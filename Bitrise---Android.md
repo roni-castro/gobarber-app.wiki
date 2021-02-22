@@ -15,7 +15,7 @@
 echo $MYAPP_KEYSTORE_BASE64 | base64 -d > app/${MYAPP_UPLOAD_STORE_FILE} > ${MYAPP_UPLOAD_STORE_FILE}
 ```
 
-5. Clique em Workflow e depois em secrets. Adicione todas as chaves/valores criadas: 
+5. Clique em Workflow e depois em secrets. Adicione todas as chaves/valores criadas. Para o CI, a chave `MYAPP_PLAYSTORE_KEY_JSON_DATA` deve estar no formato de json e não de string: 
    * MYAPP_UPLOAD_STORE_FILE
    * MYAPP_UPLOAD_KEY_ALIAS
    * MYAPP_UPLOAD_STORE_PASSWORD
